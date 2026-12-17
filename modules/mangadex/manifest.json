@@ -1,0 +1,46 @@
+{
+  "id": "mangadex-safe-v1",
+  "familyID": "mangadex-safe",
+  "name": "MangaDex (Safe)",
+  "version": "1.0.0",
+  "language": "en",
+  "contentType": "pageImages",
+  "contentRating": "safe",
+  "releaseTrack": "beta",
+  "status": "active",
+  "legacyIDs": [],
+  "contractVersion": 1,
+  "minimumAppVersion": "2.5.55",
+  "capabilities": [
+    "search",
+    "details",
+    "chapters",
+    "images"
+  ],
+  "baseURL": "https://api.mangadex.org",
+  "universalLink": "https://mangadex.org",
+  "entry": {
+    "path": "modules/mangadex/index.js",
+    "sha256": "dfe8922c932fc461419e640bf503519b342e365cbe15130fec581253cba8ccb2"
+  },
+  "icon": {
+    "path": "modules/mangadex/icon.png",
+    "sha256": "3f347d769f3d5dfd7de5d83f41ed358e5ea834ee223d1dfb921fedb11e0b0113"
+  },
+  "allowedHosts": [
+    "api.mangadex.org",
+    "uploads.mangadex.org",
+    "*.mangadex.network"
+  ],
+  "limits": {
+    "timeoutMilliseconds": 15000,
+    "maxConcurrentRequests": 2,
+    "maxResponseBytes": 8388608,
+    "maxScriptBytes": 524288,
+    "cacheTTLSeconds": 300
+  },
+  "attribution": {
+    "author": "Synthetiq Books community contributors",
+    "website": "https://synthetiq.uk/books/docs/"
+  }
+}
